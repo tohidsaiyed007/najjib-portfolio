@@ -1,0 +1,297 @@
+.about-section {
+  background: #151515;
+  color: #fff;
+  padding: 120px 8%;
+  overflow: hidden;
+}
+
+.about-container {
+  max-width: 1350px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.1fr;
+  gap: 80px;
+  align-items: center;
+}
+
+/* LEFT CONTENT */
+
+.about-label {
+  color: #c6a56b;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.about-content h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(45px, 5vw, 68px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 25px 0;
+}
+
+.about-content h2 i {
+  color: #c6a56b;
+}
+
+.about-content h3 {
+  font-size: 22px;
+  margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.about-content > p {
+  color: #999;
+  font-size: 13px;
+  line-height: 2;
+  margin-bottom: 18px;
+}
+
+/* INFORMATION */
+
+.about-information {
+  margin-top: 35px;
+  border-top: 1px solid #333;
+}
+
+.about-information div {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 17px 0;
+  border-bottom: 1px solid #333;
+}
+
+.about-information span {
+  color: #c6a56b;
+  font-size: 10px;
+  letter-spacing: 1.5px;
+}
+
+.about-information h4 {
+  font-size: 12px;
+  font-weight: 400;
+  color: #ddd;
+  text-align: right;
+}
+
+.about-button {
+  display: inline-block;
+  margin-top: 35px;
+  padding: 16px 25px;
+  background: #c6a56b;
+  color: #151515;
+  text-decoration: none;
+  font-size: 11px;
+  letter-spacing: 2px;
+  transition: 0.3s;
+}
+
+.about-button:hover {
+  background: white;
+  transform: translateY(-4px);
+}
+
+/* CERTIFICATE */
+
+.about-certificate {
+  background: #1c1c1c;
+  padding: 35px;
+  border: 1px solid #333;
+}
+
+.certificate-heading {
+  margin-bottom: 30px;
+}
+
+.certificate-heading span {
+  font-size: 10px;
+  color: #c6a56b;
+  letter-spacing: 3px;
+}
+
+.certificate-heading h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 400;
+  margin: 12px 0;
+}
+
+.certificate-heading p {
+  font-size: 12px;
+  color: #888;
+}
+
+/* IMAGE GRID */
+
+.certificate-images {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+}
+
+.certificate-card {
+  cursor: pointer;
+  min-width: 0;
+}
+
+.certificate-image {
+  position: relative;
+  height: 310px;
+  background: #252525;
+  overflow: hidden;
+  border: 1px solid #444;
+}
+
+.certificate-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 10px;
+  transition: 0.5s;
+}
+
+.certificate-card:hover img {
+  transform: scale(1.05);
+}
+
+.certificate-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.7);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  opacity: 0;
+  transition: 0.3s;
+}
+
+.certificate-card:hover .certificate-overlay {
+  opacity: 1;
+}
+
+.certificate-overlay span {
+  color: #c6a56b;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.certificate-caption {
+  padding-top: 18px;
+}
+
+.certificate-caption span {
+  color: #c6a56b;
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.certificate-caption h4 {
+  font-family: "Playfair Display", serif;
+  font-size: 18px;
+  font-weight: 400;
+  margin-top: 8px;
+}
+
+.certificate-note {
+  border-top: 1px solid #333;
+  margin-top: 30px;
+  padding-top: 22px;
+  color: #999;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.certificate-note span {
+  color: #c6a56b;
+  margin-right: 10px;
+}
+
+/* MODAL */
+
+.certificate-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: rgba(0,0,0,0.95);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.certificate-modal img {
+  max-width: 90%;
+  max-height: 85vh;
+  object-fit: contain;
+}
+
+.certificate-close {
+  position: absolute;
+  top: 25px;
+  right: 40px;
+  color: white;
+  background: transparent;
+  border: none;
+  font-size: 45px;
+  cursor: pointer;
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+
+  .about-container {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+  .about-section {
+    padding: 80px 6%;
+  }
+
+  .about-certificate {
+    padding: 20px;
+  }
+
+  .certificate-images {
+    grid-template-columns: 1fr;
+  }
+
+  .certificate-image {
+    height: 330px;
+  }
+
+  .about-information div {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .about-information h4 {
+    text-align: left;
+  }
+
+  .certificate-heading h3 {
+    font-size: 25px;
+  }
+
+  .certificate-modal {
+    padding: 15px;
+  }
+
+  .certificate-modal img {
+    max-width: 100%;
+  }
+
+  .certificate-close {
+    right: 20px;
+    top: 10px;
+  }
+
+}

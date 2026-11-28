@@ -1,0 +1,201 @@
+.experience-section {
+  background: #151515;
+  color: white;
+  padding: 110px 8%;
+}
+
+.experience-container {
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* HEADING */
+
+.experience-heading {
+  max-width: 650px;
+  margin-bottom: 70px;
+}
+
+.experience-heading span {
+  color: #c6a56b;
+  font-size: 11px;
+  letter-spacing: 4px;
+}
+
+.experience-heading h2 {
+  font-family: "Playfair Display", serif;
+  font-size: clamp(42px, 5vw, 65px);
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.experience-heading h2 i {
+  color: #c6a56b;
+}
+
+.experience-heading p {
+  color: #999;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* TIMELINE */
+
+.experience-timeline {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.experience-card {
+  display: grid;
+  grid-template-columns: 90px 1fr 40px;
+  gap: 25px;
+  padding: 40px;
+  background: #1d1d1d;
+  border: 1px solid #303030;
+  transition: 0.4s;
+}
+
+.experience-card:hover {
+  border-color: #c6a56b;
+  transform: translateY(-5px);
+}
+
+.experience-number {
+  font-family: "Playfair Display", serif;
+  font-size: 35px;
+  color: #c6a56b;
+}
+
+.experience-content > span {
+  font-size: 10px;
+  color: #c6a56b;
+  letter-spacing: 3px;
+}
+
+.experience-content h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin: 15px 0;
+}
+
+.experience-description {
+  font-size: 13px;
+  color: #999;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.experience-content h4 {
+  color: #c6a56b;
+  font-size: 11px;
+  letter-spacing: 2px;
+  margin-bottom: 18px;
+}
+
+.experience-content ul {
+  list-style: none;
+  padding: 0;
+}
+
+.experience-content li {
+  color: #aaa;
+  font-size: 13px;
+  margin-bottom: 15px;
+  padding-left: 22px;
+  position: relative;
+  line-height: 1.6;
+}
+
+.experience-content li::before {
+  content: "✦";
+  position: absolute;
+  left: 0;
+  color: #c6a56b;
+}
+
+.experience-icon {
+  color: #c6a56b;
+  font-size: 25px;
+  text-align: right;
+}
+
+/* FOOTER */
+
+.experience-footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  margin-top: 70px;
+  color: #c6a56b;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+.experience-footer div {
+  width: 35px;
+  height: 1px;
+  background: #555;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+  .experience-section {
+    padding: 80px 6%;
+  }
+
+  .experience-card {
+    grid-template-columns: 50px 1fr;
+    padding: 25px;
+    gap: 15px;
+  }
+
+  .experience-icon {
+    display: none;
+  }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+
+  .experience-heading h2 {
+    font-size: 42px;
+  }
+
+  .experience-card {
+    padding: 20px;
+    grid-template-columns: 35px 1fr;
+  }
+
+  .experience-number {
+    font-size: 24px;
+  }
+
+  .experience-content h3 {
+    font-size: 23px;
+  }
+
+  .experience-content li {
+    font-size: 12px;
+  }
+
+  .experience-footer {
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: 1px;
+  }
+
+  .experience-footer div {
+    width: 15px;
+  }
+
+}
