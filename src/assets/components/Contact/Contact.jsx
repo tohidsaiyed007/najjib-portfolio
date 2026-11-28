@@ -69,7 +69,7 @@ Message: ${formData.message}`;
 
             <div className="contact-info-item">
               <span>02 / LOCATION</span>
-              <h3>Jhunjhunu, Rajasthan</h3>
+              <h3>Rajasthan INDIA</h3>
               <p>India</p>
             </div>
 

@@ -213,12 +213,18 @@ const About = () => {
 
             <div>
               <span>LOCATION</span>
-              <h4>Jhunjhunu, Rajasthan</h4>
+              <h4>Rajasthan; India</h4>
             </div>
 
             <div>
               <span>EXPERIENCE</span>
-              <h4>July 2023 – September 2024</h4>
+              <h4> 4 YEAR+ (OMAN) </h4>
+            </div>
+
+
+              <div>
+              <span>PROJACT</span>
+              <h4>500+</h4>
             </div>
 
           </div>

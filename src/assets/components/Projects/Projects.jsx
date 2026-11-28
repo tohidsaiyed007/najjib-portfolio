@@ -548,9 +548,9 @@ const Projects = () => {
   const [selectedImage, setSelectedImage] = useState(null);
 
   const projects = imageNumbers.map((number, index) => ({
-    id: index + 1,
+    // id: index + 1,
     image: `/${number}.jpeg`,
-    title: `Architectural Project ${String(index + 1).padStart(2, "0")}`
+    // title: `Architectural Project ${String(index + 1).padStart(2, "0")}`
   }));
 
   return (
@@ -578,7 +578,7 @@ const Projects = () => {
           </div>
 
           <div className="projects-count">
-            <h3>18</h3>
+            {/* <h3>500+</h3> */}
             <span>PROJECT VISUALS</span>
           </div>
 
